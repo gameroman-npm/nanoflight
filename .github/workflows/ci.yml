@@ -31,8 +31,8 @@ jobs:
       - name: Build
         run: bun run build
 
-      - name: Run tests
-        run: bun run test
-
       - name: Lint
         run: bun lint
+
+      - name: Run tests
+        run: bun run test
