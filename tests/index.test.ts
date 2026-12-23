@@ -63,7 +63,7 @@ describe("nanoflight", () => {
     });
 
     // First attempt fails
-    expect(fetcher("key", task)).rejects.toThrow("Network Error");
+    await expect(fetcher("key", task)).rejects.toThrow("Network Error");
 
     // Second attempt (after failure)
     shouldFail = false;
