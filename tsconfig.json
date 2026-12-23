@@ -1,7 +1,5 @@
 {
-  "extends": "@gameroman/config/tsconfig/isolated",
-  "compilerOptions": {
-    "types": ["bun"]
-  },
+  "extends": "@gameroman/config/ts/isolated",
+  "compilerOptions": { "types": ["bun"] },
   "include": ["src", "tests"]
 }
